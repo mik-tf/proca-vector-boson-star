@@ -1,0 +1,5 @@
+solutions 1
+6 0
+7 0
+8 epsilon/45
+p5 -(epsilon**2 + gamma)/30 m3 epsilon/3 m5 -2*(3*epsilon**3 + epsilon*gamma - 1)/45

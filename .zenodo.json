@@ -1,0 +1,33 @@
+{
+  "title": "Radial stability and the mass maximum of spherical one-node Proca (massive spin-1 vector) boson stars with central amplitude up to 0.4756",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/proca-vector-boson-star",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>A computer-assisted proof that the spherical one-node family of four-dimensional Einstein-Proca boson stars forms a real-analytic branch on central amplitudes (0, 0.4756], reaches a unique maximum mass M_max in [1.0581152, 1.0581159] M_Pl^2/mu at f_0^c in [0.132438, 0.132464], and transitions from strict radial linear stability to a single exponentially growing radial mode across that maximum. Using a dual-variable reduction, a two-channel Sturm-Liouville index theorem via a 2x2 static Jacobian, and a deterministic zero-libm directed-rounding C99 interval certificate (-O0 and -O2 byte-identical) with an independent 30-digit mpmath check, we prove strict linear stability for 0 &lt; f_0 &lt; f_0^c, a simple zero eigenvalue at f_0^c, and exactly one unstable radial mode for f_0^c &lt; f_0 &lt;= 0.4756.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Proca stars",
+    "boson stars",
+    "Einstein-Proca equations",
+    "radial stability",
+    "maximum mass",
+    "turning point",
+    "computer-assisted proof",
+    "interval arithmetic"
+  ],
+  "language": "eng"
+}

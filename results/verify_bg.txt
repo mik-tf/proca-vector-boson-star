@@ -1,0 +1,6 @@
+Proca t [-1]
+Proca r [1]
+rho 0 pr 0 Ttr 0
+Gtt 0
+Gsum 0
+Gtr 0

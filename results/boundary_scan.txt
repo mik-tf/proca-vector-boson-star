@@ -1,0 +1,10 @@
+Lemma sa (symbol)                                    points  143 counterexamples 0
+Lemma tail (kernel bounds)                           points  350 counterexamples 0
+Lemma jtail (k'X at 1)                               points  168 counterexamples 0
+Lemma jtail (derivative factor)                      points  192 counterexamples 0
+Lemma origin                                         points   90 counterexamples 0
+Theorem branch (1)-(4)                               points  189 counterexamples 0
+Theorem mass                                         points  116 counterexamples 0
+Lemmas jac, origin, index, jtail (zeros of J)        points   52 counterexamples 0
+Theorem stab, Lemmas index, zero (operator L)        points   47 counterexamples 0
+TOTAL points 1347 counterexamples 0

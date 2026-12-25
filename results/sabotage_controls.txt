@@ -1,0 +1,13 @@
+ 1 slabs  5.. 5  control PASS  fault REJECTED at [matching FAIL]  centre of the branch polynomial shifted by 2^-20
+ 2 slabs  3.. 4  control PASS  fault REJECTED at [glue FAIL]  branch jump of 2^-20 between neighbouring slabs
+ 3 slabs  5.. 5  control PASS  fault REJECTED at [GATE binding FAIL]  sign of the binding function reversed
+ 4 slabs 16..16  control PASS  fault REJECTED at [GATE vprime FAIL]  sign of V' reversed on the critical slab
+ 5 slabs 16..16  control PASS  fault REJECTED at [bracket FAIL]  left end of the critical bracket moved to s = 1/2
+ 6 slabs 15..18  control PASS  fault REJECTED at [order FAIL]  sign of V reversed on slab 18, after the critical slab
+ 7 slabs  5.. 5  control PASS  fault REJECTED at [GATE profile FAIL]  sign of y reversed
+ 8 slabs  5.. 5  control PASS  fault REJECTED at [GATE jacobian FAIL]  sign of the J enclosure on the first interval reversed
+ 9 slabs  5.. 5  control PASS  fault REJECTED at [GATE jtail FAIL]  tail seed of the mass variation enlarged 10^7 times
+10 slabs  5.. 5  control PASS  fault REJECTED at [GATE index FAIL]  zero count of J changed by one
+11 slabs 16..16  control PASS  fault REJECTED at [GATE onecrit FAIL]  a second critical slab counted
+12 slabs  5.. 5  control PASS  fault REJECTED at [integrate FAIL]  error radius 1 put into the solution for x > 4
+paired controls: 12/12

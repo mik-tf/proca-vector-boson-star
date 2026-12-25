@@ -1,0 +1,6 @@
+O2: fma 0 hwsqrt 0 x87 0 libm 0
+O0: fma 0 hwsqrt 0 x87 0 libm 0
+half a: -O0 == -O2, byte-identical, SHA-256 ffcfc299a88997f6814babc42c671b845afc80c06a0c8840908cf58fd9db9edd
+ALL PASS ncrit 1
+half b: -O0 == -O2, byte-identical, SHA-256 0799ae9e16f8aea2b07499738753fa9d903710283ddb071977b07f495e83aab7
+ALL PASS ncrit 0

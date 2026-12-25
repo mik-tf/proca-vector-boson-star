@@ -1,0 +1,21 @@
+/* Non-rigorous seed: Chebyshev coefficients of gamma*(eps) on [0,0.62]. */
+static const double SEED[19]={
+0x1.bb1aeb8781a6ep+0,
+0x1.67ee2bbc637b4p-1,
+0x1.25eb671a523e4p-9,
+0x1.85ec99293414dp-9,
+-0x1.20e3b972839dep-11,
+0x1.7f8170487f24fp-14,
+-0x1.ebfa9b28ef774p-17,
+0x1.3bd46c61f738ep-19,
+-0x1.a1c80bfc85b8ap-22,
+0x1.206d31d9818b7p-24,
+-0x1.9dd96092956e1p-27,
+0x1.30743cf16ced2p-29,
+-0x1.c5a1292451631p-32,
+0x1.53d6bea791d4ap-34,
+-0x1.ff44443a3c9c7p-37,
+0x1.8319dc4abd068p-39,
+-0x1.27b8dd8a9dd8ep-41,
+0x1.ba189726d4179p-44,
+-0x1.c032a04de8af8p-47};

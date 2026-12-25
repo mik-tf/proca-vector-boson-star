@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Radial stability and the mass maximum of spherical one-node Proca (massive spin-1 vector) boson stars with central amplitude up to 0.4756"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-25
+version: "1.0"
+repository-code: "https://github.com/mik-tf/proca-vector-boson-star"
+license: CC-BY-4.0
+keywords:
+  - Proca stars
+  - boson stars
+  - Einstein-Proca equations
+  - radial stability
+  - maximum mass
+  - turning point
+  - computer-assisted proof
+  - interval arithmetic

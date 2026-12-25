@@ -1,0 +1,37 @@
+RESIDUAL-RISK AUDIT, 2026-12-25
+Paper: spherical one-node Proca stars (proca-vector-boson-star-paper)
+
+1. OUTWARD ROUNDING OF PRINTED BOUNDS
+Before: code/proca_cert.c computed with upward rounding (MXCSR), but its decimals came
+from printf, which rounds to nearest. Some printed decimals were therefore inward.
+Found inward in paper.md:
+  eps_c upper end      0.259855137505  inward by 3.8e-13, now 0.259855137506
+  M_max^2 lower end    1.11960781926   inward by 1.6e-12, now 1.11960781925
+  M_max^2 upper end    1.11960908736   inward by 1.5e-12, now 1.11960908737
+  binding, last slab   -0.0093 quoted, certified bound -0.00929, now -0.0092
+Found inward in the certificate file only: both ends of omega_c^2, lower end of mu_c.
+The hexadecimal endpoints were always correct and have not changed the theorems.
+Fix: every decimal is read back with strtod and moved outward until it encloses the value.
+Check: code/audit_bounds.py compares each quoted bound with the hexadecimal endpoints in
+exact rational arithmetic (results/outward_audit.txt).
+Result: 178 comparisons, 0 inward or missing.
+
+2. PAIRED SABOTAGE CONTROLS
+Before: the paper had no sabotage tests.
+Now: code/sabotage.py puts 12 faults into the certifier, one at a time. A row counts only
+if the faulty run fails with the named gate message and the same slabs without the fault
+pass without that message (results/sabotage_controls.txt).
+Result: 12/12 controls PASS, 12/12 faults REJECTED at the named gate.
+
+3. SCAN AT THE EDGES OF THE HYPOTHESES
+code/boundary_scan.py is a separate program (scipy DOP853 and mpmath, 40 digits). It
+shares no code with the certifier (results/boundary_scan.txt).
+Result: 1347 points, 0 counterexamples. No hypothesis had to be changed.
+This is a floating-point search. It is not a proof.
+
+4. REPLAY AFTER THE FIX
+code/replay.sh: -O2 and -O0 outputs byte-identical, ALL PASS on both halves, opcode audit
+0 fused multiply-add, 0 hardware square root, 0 x87, 0 libm (code/replay_record.txt).
+code/mpcheck.py at 30 digits: 311 comparisons, 0 violations.
+
+VERDICT: 0 inward bounds remain, 12/12 paired controls, 1347 points with 0 counterexamples.
