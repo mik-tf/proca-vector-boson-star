@@ -32,7 +32,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **Keywords.** Proca stars, boson stars, Einstein-Proca equations, radial stability, maximum mass, turning point, computer-assisted proof, interval arithmetic.
 
-*Version 1.0, 2026-12-25. CC BY 4.0.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25641771](https://doi.org/10.5281/zenodo.25641771). CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -529,7 +529,7 @@ The theorems concern linear radial perturbations, the range $f_0\le0.4756$, and 
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/proca-vector-boson-star; the archived DOI is added in version 1.0.1. The folder `code/` contains the certificate `proca_cert.c`, its seed coefficients `proca_seed.h`, the replay script `replay.sh`, the independent check `mpcheck.py`, the sabotage controls `sabotage.py`, the audit of the printed bounds `audit_bounds.py`, the edge search `boundary_scan.py`, and the algebra scripts `verify_bg.py`, `puls.py`, `zeromode.py`, `zmcheck.py` and `origin_lemma.py`. The script `lowest_mode.py` computes the numerical eigenvalues of Figure 3(b), which are not part of the proof. The folder `results/` contains their outputs. In the certificate records the line `GHAT` of a slab gives the coefficients of $\hat\gamma_i$, and the line `CLASS` gives the constants of the class $D_i$. The independent check made 311 comparisons and found no violation. The file `code/replay_record.txt` records the replay with the SHA-256 values of the outputs. The command `sh replay.sh <existing build directory>` rebuilds the program at both optimization levels, audits the machine code, runs all slabs and compares the outputs. It takes about three minutes with two processes.
+The code and data are archived at https://github.com/mik-tf/proca-vector-boson-star (DOI: 10.5281/zenodo.25641771). The folder `code/` contains the certificate `proca_cert.c`, its seed coefficients `proca_seed.h`, the replay script `replay.sh`, the independent check `mpcheck.py`, the sabotage controls `sabotage.py`, the audit of the printed bounds `audit_bounds.py`, the edge search `boundary_scan.py`, and the algebra scripts `verify_bg.py`, `puls.py`, `zeromode.py`, `zmcheck.py` and `origin_lemma.py`. The script `lowest_mode.py` computes the numerical eigenvalues of Figure 3(b), which are not part of the proof. The folder `results/` contains their outputs. In the certificate records the line `GHAT` of a slab gives the coefficients of $\hat\gamma_i$, and the line `CLASS` gives the constants of the class $D_i$. The independent check made 311 comparisons and found no violation. The file `code/replay_record.txt` records the replay with the SHA-256 values of the outputs. The command `sh replay.sh <existing build directory>` rebuilds the program at both optimization levels, audits the machine code, runs all slabs and compares the outputs. It takes about three minutes with two processes.
 
 The program is strict C99. The build flags are `-std=c99 -O2 -fno-fast-math -ffp-contract=off -frounding-math -mno-fma -fno-builtin`. The disassembly has no fused multiply-add, no hardware square root, no x87 instruction, and no link to the mathematical library. The outputs of the builds at `-O0` and `-O2` are byte for byte identical.
 
